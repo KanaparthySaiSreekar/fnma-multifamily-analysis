@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "Scope": "Overall",
+      "Last-2yr growth (%)": 23.309762464548456,
+      "Peak 60+ DQ (%)": 0.6174659661298885,
+      "GFC peak loss (bps)": 23.542739623799445,
+      "Recent thin DSCR (%)": 22.52443653110232,
+      "10-yr distress (%)": 0.23133051645675703
+    },
+    {
+      "Scope": "Atlanta",
+      "Last-2yr growth (%)": -30.793451043679422,
+      "Peak 60+ DQ (%)": 2.150201536929845,
+      "GFC peak loss (bps)": 352.2449388761297,
+      "Recent thin DSCR (%)": 22.536912806927045,
+      "10-yr distress (%)": 0.23181622741447966
+    },
+    {
+      "Scope": "Miami",
+      "Last-2yr growth (%)": 30.992771591466738,
+      "Peak 60+ DQ (%)": 0.12366177564167811,
+      "GFC peak loss (bps)": 96.29552969821255,
+      "Recent thin DSCR (%)": 26.38637352897517,
+      "10-yr distress (%)": 0.0
+    },
+    {
+      "Scope": "Indianapolis",
+      "Last-2yr growth (%)": 37.73218842468171,
+      "Peak 60+ DQ (%)": 0.0,
+      "GFC peak loss (bps)": 92.99060952398112,
+      "Recent thin DSCR (%)": 9.206815141845816,
+      "10-yr distress (%)": 0.0
+    },
+    {
+      "Scope": "Salt Lake City",
+      "Last-2yr growth (%)": 148.5395077760133,
+      "Peak 60+ DQ (%)": 0.0,
+      "GFC peak loss (bps)": null,
+      "Recent thin DSCR (%)": 47.851130845442995,
+      "10-yr distress (%)": 0.0
+    }
+  ]
+}

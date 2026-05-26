@@ -1,0 +1,22 @@
+# Raw FNMA data — too large for Git and subject to redistribution restrictions (FAQ Q34)
+*.csv
+*.zip
+
+# Parquet caches — rebuildable from CSV via scripts/00, 01, 02
+out/data/*.parquet
+
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

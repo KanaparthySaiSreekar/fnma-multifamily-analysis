@@ -1,0 +1,52 @@
+### Use the below section to adjust for DSC and create revised_dsc
+
+import numpy_financial as npf
+
+def dsc_period(date):
+    if date <= datetime.datetime(2012,2,29):
+        return 1
+    elif date <= datetime.datetime(2017,11,30):
+        return 2
+    else:
+        return 3
+
+def dsc_pi(ir, am_type, am_term, amount):
+    if am_type == "Interest Only/Balloon":
+        return abs(npf.pmt((ir/1200), 360, amount))
+    else:
+        return abs(npf.pmt((ir/1200), am_term, amount))
+
+def adjusted_dsc(dsc_period, amortization_type, loan_product_type, adjusted_dsc, uw_dsc):
+    if dsc_period == 2 and amortization_type in ("Interest Only/Balloon", "Interest Only/Amortizing/Balloon") and loan_product_type in ("DUS", "Non-DUS"):
+        return adjusted_dsc
+    elif dsc_period == 3 and amortization_type in ("Interest Only/Balloon"):
+        return adjusted_dsc
+    else:
+        return uw_dsc #Underwritten DSCR
+
+
+df['emi_int'] = (df['orig_upb'] * df['Original Interest Rate'])/ 1200
+
+emi_pi_func = lambda x: dsc_pi(x['Original Interest Rate'], x['amortization_type'], x['amortization term'], x['Orig UPB'])
+
+df['emi_pi'] = df.apply(emi_pi_func, axis=1)
+
+df['adjusted_dsc'] = (df['emi_int']/df['emi_pi']) * df['Underwritten DSCR']
+
+final_adjusted_dsc_func = lambda x: adjusted_dsc(x.dsc_period, x['Amortization Type'], x['Loan Product Type'], x.adjusted_dsc, x['Underwritten DSCR'])
+
+### Use the below section to adjust losses and create adjusted_losses value
+
+def loss_adjust(loss_amount, loss_sharing_type):
+    if pd.isna(loss_amount):
+        return 0
+    elif loss_amount < 0:
+        return 0
+    elif loss_sharing_type == "Pari Passu":
+        return loss_amount/0.66
+    elif loss_sharing_type == "Standard DUS":
+        return loss_amount/0.826
+    elif loss_sharing_type == "":
+        return loss_amount/0.69
+    else:
+        return loss_amount

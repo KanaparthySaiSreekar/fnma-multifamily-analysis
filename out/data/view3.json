@@ -1,0 +1,172 @@
+{
+  "annual_loss_rate_bps": {
+    "Overall": [
+      {
+        "year": 2008,
+        "bps": 1.6438370684887438
+      },
+      {
+        "year": 2009,
+        "bps": 5.8465030242707465
+      },
+      {
+        "year": 2010,
+        "bps": 9.692614597508896
+      },
+      {
+        "year": 2011,
+        "bps": 23.542739623799445
+      },
+      {
+        "year": 2012,
+        "bps": 20.670340814472112
+      },
+      {
+        "year": 2013,
+        "bps": 15.477842736954148
+      }
+    ],
+    "Atlanta": [
+      {
+        "year": 2008,
+        "bps": 0.0
+      },
+      {
+        "year": 2009,
+        "bps": 32.615224818695495
+      },
+      {
+        "year": 2010,
+        "bps": 128.96408018141904
+      },
+      {
+        "year": 2011,
+        "bps": 175.27050844458367
+      },
+      {
+        "year": 2012,
+        "bps": 352.2449388761297
+      },
+      {
+        "year": 2013,
+        "bps": 94.84488915853625
+      }
+    ],
+    "Miami": [
+      {
+        "year": 2008,
+        "bps": 0.0
+      },
+      {
+        "year": 2009,
+        "bps": 0.0
+      },
+      {
+        "year": 2010,
+        "bps": 4.890755855885759
+      },
+      {
+        "year": 2011,
+        "bps": 8.383489736970775
+      },
+      {
+        "year": 2012,
+        "bps": 96.29552969821255
+      },
+      {
+        "year": 2013,
+        "bps": 39.66158784746967
+      }
+    ],
+    "Indianapolis": [
+      {
+        "year": 2008,
+        "bps": 0.0
+      },
+      {
+        "year": 2009,
+        "bps": 72.13574150071737
+      },
+      {
+        "year": 2010,
+        "bps": 46.39480112740921
+      },
+      {
+        "year": 2011,
+        "bps": 0.0
+      },
+      {
+        "year": 2012,
+        "bps": 92.99060952398112
+      },
+      {
+        "year": 2013,
+        "bps": 0.0
+      }
+    ],
+    "Salt Lake City": [
+      {
+        "year": 2008,
+        "bps": 0.0
+      },
+      {
+        "year": 2009,
+        "bps": 0.0
+      },
+      {
+        "year": 2010,
+        "bps": 0.0
+      },
+      {
+        "year": 2011,
+        "bps": 0.0
+      },
+      {
+        "year": 2012,
+        "bps": 0.0
+      },
+      {
+        "year": 2013,
+        "bps": 0.0
+      }
+    ]
+  },
+  "peaks": [
+    {
+      "Scope": "Overall",
+      "Peak year": 2011,
+      "Peak loss rate (bps)": 23.542739623799445,
+      "6-yr cumulative loss (adjusted)": 1025181662.9460555,
+      "# credit events 2008\u201313": 392
+    },
+    {
+      "Scope": "Atlanta",
+      "Peak year": 2012,
+      "Peak loss rate (bps)": 352.2449388761297,
+      "6-yr cumulative loss (adjusted)": 135081409.68921712,
+      "# credit events 2008\u201313": 40
+    },
+    {
+      "Scope": "Miami",
+      "Peak year": 2012,
+      "Peak loss rate (bps)": 96.29552969821255,
+      "6-yr cumulative loss (adjusted)": 24766757.15496368,
+      "# credit events 2008\u201313": 8
+    },
+    {
+      "Scope": "Indianapolis",
+      "Peak year": 2012,
+      "Peak loss rate (bps)": 92.99060952398112,
+      "6-yr cumulative loss (adjusted)": 10430639.119671289,
+      "# credit events 2008\u201313": 4
+    },
+    {
+      "Scope": "Salt Lake City",
+      "Peak year": "\u2014",
+      "Peak loss rate (bps)": null,
+      "6-yr cumulative loss (adjusted)": 0.0,
+      "# credit events 2008\u201313": 0
+    }
+  ],
+  "adjustment_note": "Loss values grossed up from Fannie Mae net-of-loss-sharing reporting per institution policy (Pari Passu /0.66, Standard DUS /0.826, blank /0.69)."
+}
